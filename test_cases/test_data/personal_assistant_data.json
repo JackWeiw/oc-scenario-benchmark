@@ -1,0 +1,329 @@
+{
+  "metadata": {
+    "name": "个人助理本地知识库",
+    "version": "1.0.0",
+    "description": "用于CASE_003离线测试的个人助理数据",
+    "total_items": 25,
+    "topics": [
+      "会议管理",
+      "任务追踪",
+      "项目信息",
+      "技术知识",
+      "日程安排"
+    ],
+    "source_type": "curated_offline_dataset",
+    "created_at": "2026-03-01"
+  },
+  "meetings": [
+    {
+      "id": "meeting_001",
+      "title": "微服务架构评审会议",
+      "date": "2026-03-03",
+      "time": "10:00-11:00",
+      "participants": [
+        "张伟",
+        "李工程师",
+        "王架构师",
+        "赵测试"
+      ],
+      "agenda": "1）API网关设计方案评审；2）服务拆分边界确认；3）数据一致性方案讨论",
+      "status": "scheduled",
+      "project": "微服务架构重构",
+      "priority": "high"
+    },
+    {
+      "id": "meeting_002",
+      "title": "任务进度同步会",
+      "date": "2026-03-05",
+      "time": "14:00-15:00",
+      "participants": [
+        "张伟",
+        "开发团队全体成员"
+      ],
+      "agenda": "1）本周任务完成情况汇报；2）下周任务计划讨论；3）技术难点分享",
+      "status": "scheduled",
+      "project": "微服务架构重构",
+      "priority": "medium"
+    },
+    {
+      "id": "meeting_003",
+      "title": "代码审查会议",
+      "date": "2026-03-04",
+      "time": "16:30-17:30",
+      "participants": [
+        "张伟",
+        "陈高级工程师"
+      ],
+      "agenda": "1）用户服务模块代码审查；2）性能优化建议讨论",
+      "status": "scheduled",
+      "project": "微服务架构重构",
+      "priority": "medium"
+    },
+    {
+      "id": "meeting_004",
+      "title": "项目启动会",
+      "date": "2026-02-25",
+      "time": "09:00-10:30",
+      "participants": [
+        "张伟",
+        "项目组全体成员",
+        "产品经理"
+      ],
+      "agenda": "1）项目背景和目标介绍；2）团队分工确认；3）里程碑计划制定",
+      "status": "completed",
+      "project": "微服务架构重构",
+      "priority": "high"
+    },
+    {
+      "id": "meeting_005",
+      "title": "技术选型讨论会",
+      "date": "2026-02-28",
+      "time": "14:00-16:00",
+      "participants": [
+        "张伟",
+        "技术委员会成员"
+      ],
+      "agenda": "1）框架选型对比；2）数据库选型讨论；3）部署方案确认",
+      "status": "completed",
+      "project": "微服务架构重构",
+      "priority": "high"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "task_001",
+      "title": "微服务API设计",
+      "due_date": "2026-03-02",
+      "priority": "high",
+      "status": "completed",
+      "project": "微服务架构重构",
+      "description": "设计用户服务、订单服务、商品服务的RESTful API接口"
+    },
+    {
+      "id": "task_002",
+      "title": "数据库迁移脚本编写",
+      "due_date": "2026-03-06",
+      "priority": "high",
+      "status": "in_progress",
+      "project": "微服务架构重构",
+      "description": "编写从单体数据库到分库分表的迁移脚本，包括数据校验逻辑",
+      "progress_percent": 50
+    },
+    {
+      "id": "task_003",
+      "title": "单元测试编写",
+      "due_date": "2026-03-10",
+      "priority": "medium",
+      "status": "todo",
+      "project": "微服务架构重构",
+      "description": "为各微服务模块编写单元测试，目标覆盖率80%以上"
+    },
+    {
+      "id": "task_004",
+      "title": "Docker容器化配置",
+      "due_date": "2026-03-08",
+      "priority": "medium",
+      "status": "in_progress",
+      "project": "微服务架构重构",
+      "description": "为各微服务编写Dockerfile和docker-compose配置",
+      "progress_percent": 30
+    },
+    {
+      "id": "task_005",
+      "title": "API网关配置",
+      "due_date": "2026-03-12",
+      "priority": "high",
+      "status": "todo",
+      "project": "微服务架构重构",
+      "description": "配置Kong API网关，包括路由、限流、认证等"
+    },
+    {
+      "id": "task_006",
+      "title": "服务注册与发现配置",
+      "due_date": "2026-03-15",
+      "priority": "medium",
+      "status": "todo",
+      "project": "微服务架构重构",
+      "description": "配置Consul服务注册中心，实现服务自动发现"
+    },
+    {
+      "id": "task_007",
+      "title": "监控告警系统搭建",
+      "due_date": "2026-03-20",
+      "priority": "medium",
+      "status": "todo",
+      "project": "微服务架构重构",
+      "description": "搭建Prometheus + Grafana监控体系，配置核心指标告警"
+    },
+    {
+      "id": "task_008",
+      "title": "日志聚合系统配置",
+      "due_date": "2026-03-18",
+      "priority": "low",
+      "status": "todo",
+      "project": "微服务架构重构",
+      "description": "配置ELK日志收集和分析系统"
+    }
+  ],
+  "projects": [
+    {
+      "id": "project_001",
+      "name": "微服务架构重构",
+      "deadline": "2026-03-31",
+      "status": "active",
+      "phase": "M1-需求确认",
+      "progress_percent": 15,
+      "description": "将现有单体应用拆分为微服务架构，提升系统可维护性和扩展性",
+      "team_members": [
+        "张伟",
+        "李工程师",
+        "王架构师",
+        "赵测试",
+        "陈高级工程师"
+      ]
+    }
+  ],
+  "technical_knowledge": [
+    {
+      "id": "tech_001",
+      "title": "Spring Cloud微服务架构详解",
+      "type": "article",
+      "content": "Spring Cloud是一套完整的微服务解决方案，包含服务注册与发现（Eureka/Consul）、配置中心（Config Server）、API网关（Gateway/Zuul）、负载均衡（Ribbon）、熔断器（Hystrix/Resilience4j）等组件。本文详细介绍各组件的作用和使用方法，以及在实际项目中的最佳实践。",
+      "tags": [
+        "Spring Cloud",
+        "微服务",
+        "Java",
+        "架构"
+      ],
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "tech_002",
+      "title": "Docker容器化部署实战",
+      "type": "article",
+      "content": "Docker是目前最流行的容器化技术。本文从基础概念开始，介绍Dockerfile编写、镜像构建、容器运行、网络配置、数据持久化等核心知识。实战案例：将一个Spring Boot应用容器化，并配置docker-compose实现多服务编排。",
+      "tags": [
+        "Docker",
+        "容器化",
+        "DevOps",
+        "部署"
+      ],
+      "difficulty": "beginner"
+    },
+    {
+      "id": "tech_003",
+      "title": "Kubernetes入门与实践",
+      "type": "article",
+      "content": "Kubernetes是容器编排的事实标准。本文介绍K8s核心概念：Pod、Deployment、Service、Ingress、ConfigMap、Secret等。通过实际案例演示如何部署一个微服务应用到K8s集群，包括滚动更新、自动扩缩容、健康检查等高级特性。",
+      "tags": [
+        "Kubernetes",
+        "K8s",
+        "容器编排",
+        "云原生"
+      ],
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "tech_004",
+      "title": "API网关设计与实现",
+      "type": "article",
+      "content": "API网关是微服务架构的入口，承担路由、认证、限流、监控等职责。本文对比主流API网关：Kong、Nginx、Spring Cloud Gateway，分析各自的优缺点和适用场景。实战部分：使用Kong配置JWT认证、速率限制、请求转换等功能。",
+      "tags": [
+        "API网关",
+        "Kong",
+        "微服务",
+        "架构"
+      ],
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "tech_005",
+      "title": "分布式事务解决方案",
+      "type": "article",
+      "content": "微服务架构下，分布式事务是一个复杂问题。本文介绍主流解决方案：1）两阶段提交（2PC）- 强一致性但性能差；2）TCC（Try-Confirm-Cancel）- 业务侵入但性能好；3）Saga模式 - 长事务拆分，最终一致性；4）本地消息表 - 异步确保。结合实际案例，分析各方案的适用场景。",
+      "tags": [
+        "分布式事务",
+        "2PC",
+        "TCC",
+        "Saga"
+      ],
+      "difficulty": "advanced"
+    },
+    {
+      "id": "tech_006",
+      "title": "Prometheus监控体系搭建",
+      "type": "article",
+      "content": "Prometheus是云原生监控的首选方案。本文介绍Prometheus架构、数据模型、查询语言PromQL、告警规则配置。实战：搭建完整的监控体系，包括应用指标采集、Grafana可视化、Alertmanager告警通知。",
+      "tags": [
+        "Prometheus",
+        "监控",
+        "可观测性",
+        "Grafana"
+      ],
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "tech_007",
+      "title": "Redis缓存设计与优化",
+      "type": "article",
+      "content": "Redis是高性能缓存的首选。本文介绍Redis数据类型、持久化机制、集群模式、缓存设计模式。最佳实践：缓存穿透、缓存击穿、缓存雪崩的解决方案；缓存更新策略（Cache Aside、Read Through、Write Through）；Redis性能优化技巧。",
+      "tags": [
+        "Redis",
+        "缓存",
+        "性能优化",
+        "NoSQL"
+      ],
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "tech_008",
+      "title": "MySQL分库分表实践",
+      "type": "article",
+      "content": "随着数据量增长，分库分表是必然选择。本文介绍分库分表策略：垂直拆分（按业务拆分）、水平拆分（按数据量拆分）。ShardingSphere是Java生态的分库分表中间件，本文详细介绍其使用方法和配置技巧。实战：将用户表按用户ID哈希分表。",
+      "tags": [
+        "MySQL",
+        "分库分表",
+        "ShardingSphere",
+        "数据库"
+      ],
+      "difficulty": "advanced"
+    },
+    {
+      "id": "tech_009",
+      "title": "RabbitMQ消息队列实战",
+      "type": "article",
+      "content": "消息队列是异步解耦的利器。本文介绍RabbitMQ核心概念：Exchange、Queue、Binding、Routing Key。消息模式：Work Queue、Publish/Subscribe、Routing、Topics。可靠性保证：消息确认、持久化、死信队列。实战：实现订单异步处理和通知推送。",
+      "tags": [
+        "RabbitMQ",
+        "消息队列",
+        "异步",
+        "解耦"
+      ],
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "tech_010",
+      "title": "Git工作流最佳实践",
+      "type": "article",
+      "content": "规范的Git工作流是团队协作的基础。本文介绍主流工作流：Git Flow（功能分支、发布分支、热修复分支）、GitHub Flow（简单直接）、GitLab Flow（结合CI/CD）。分支命名规范、提交信息规范、Code Review流程。实战：配置Git钩子实现提交前检查。",
+      "tags": [
+        "Git",
+        "版本控制",
+        "工作流",
+        "团队协作"
+      ],
+      "difficulty": "beginner"
+    }
+  ],
+  "schedule_preferences": {
+    "work_hours": "9:00-18:00",
+    "commute_time": "30分钟",
+    "meeting_times": [
+      "10:00-12:00",
+      "14:00-16:00"
+    ],
+    "focus_time": "9:00-11:00",
+    "break_reminder": "每小时",
+    "notification_style": "简洁高效"
+  }
+}

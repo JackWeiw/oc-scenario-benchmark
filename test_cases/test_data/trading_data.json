@@ -1,0 +1,455 @@
+{
+  "metadata": {
+    "name": "量化交易本地知识库",
+    "version": "1.0.0",
+    "description": "用于CASE_004离线测试的量化交易数据",
+    "total_items": 30,
+    "topics": [
+      "股票历史数据",
+      "技术指标",
+      "交易策略",
+      "风险管理",
+      "市场分析"
+    ],
+    "source_type": "curated_offline_dataset",
+    "created_at": "2026-03-01"
+  },
+  "stocks": [
+    {
+      "symbol": "TECH001",
+      "name": "科技创新股A",
+      "sector": "科技",
+      "current_price": 128.5,
+      "price_history": [
+        120.0,
+        122.5,
+        121.0,
+        125.0,
+        126.5,
+        128.0,
+        128.5
+      ],
+      "indicators": {
+        "ma20": 124.5,
+        "ma50": 118.0,
+        "rsi": 68.5,
+        "macd": 2.5,
+        "bollinger_upper": 135.0,
+        "bollinger_lower": 114.0
+      },
+      "volume": 1500000,
+      "market_cap": "50B"
+    },
+    {
+      "symbol": "TECH002",
+      "name": "科技创新股B",
+      "sector": "科技",
+      "current_price": 85.2,
+      "price_history": [
+        82.0,
+        83.5,
+        84.0,
+        84.5,
+        85.0,
+        85.5,
+        85.2
+      ],
+      "indicators": {
+        "ma20": 84.1,
+        "ma50": 80.5,
+        "rsi": 58.2,
+        "macd": 0.8,
+        "bollinger_upper": 88.0,
+        "bollinger_lower": 80.0
+      },
+      "volume": 2200000,
+      "market_cap": "30B"
+    },
+    {
+      "symbol": "TECH003",
+      "name": "科技创新股C",
+      "sector": "科技",
+      "current_price": 210.0,
+      "price_history": [
+        195.0,
+        200.0,
+        205.0,
+        208.0,
+        212.0,
+        215.0,
+        210.0
+      ],
+      "indicators": {
+        "ma20": 205.8,
+        "ma50": 198.0,
+        "rsi": 62.0,
+        "macd": 3.2,
+        "bollinger_upper": 225.0,
+        "bollinger_lower": 188.0
+      },
+      "volume": 800000,
+      "market_cap": "80B"
+    },
+    {
+      "symbol": "FIN001",
+      "name": "金融股A",
+      "sector": "金融",
+      "current_price": 45.8,
+      "price_history": [
+        44.0,
+        44.5,
+        45.0,
+        45.2,
+        45.5,
+        45.8,
+        45.8
+      ],
+      "indicators": {
+        "ma20": 45.0,
+        "ma50": 43.5,
+        "rsi": 55.0,
+        "macd": 0.5,
+        "bollinger_upper": 47.0,
+        "bollinger_lower": 43.0
+      },
+      "volume": 3500000,
+      "market_cap": "120B"
+    },
+    {
+      "symbol": "FIN002",
+      "name": "金融股B",
+      "sector": "金融",
+      "current_price": 72.3,
+      "price_history": [
+        70.0,
+        71.0,
+        71.5,
+        72.0,
+        72.5,
+        72.8,
+        72.3
+      ],
+      "indicators": {
+        "ma20": 71.7,
+        "ma50": 70.0,
+        "rsi": 60.5,
+        "macd": 1.0,
+        "bollinger_upper": 75.0,
+        "bollinger_lower": 68.0
+      },
+      "volume": 1800000,
+      "market_cap": "90B"
+    },
+    {
+      "symbol": "CONS001",
+      "name": "消费股A",
+      "sector": "消费",
+      "current_price": 156.0,
+      "price_history": [
+        150.0,
+        152.0,
+        154.0,
+        155.0,
+        156.5,
+        157.0,
+        156.0
+      ],
+      "indicators": {
+        "ma20": 154.1,
+        "ma50": 148.0,
+        "rsi": 64.0,
+        "macd": 2.0,
+        "bollinger_upper": 162.0,
+        "bollinger_lower": 146.0
+      },
+      "volume": 1200000,
+      "market_cap": "200B"
+    },
+    {
+      "symbol": "CONS002",
+      "name": "消费股B",
+      "sector": "消费",
+      "current_price": 92.5,
+      "price_history": [
+        88.0,
+        89.5,
+        90.0,
+        91.0,
+        92.0,
+        93.0,
+        92.5
+      ],
+      "indicators": {
+        "ma20": 90.6,
+        "ma50": 87.0,
+        "rsi": 61.0,
+        "macd": 1.5,
+        "bollinger_upper": 96.0,
+        "bollinger_lower": 85.0
+      },
+      "volume": 2500000,
+      "market_cap": "60B"
+    },
+    {
+      "symbol": "HEALTH001",
+      "name": "医药股A",
+      "sector": "医药",
+      "current_price": 178.5,
+      "price_history": [
+        170.0,
+        172.0,
+        175.0,
+        176.0,
+        178.0,
+        180.0,
+        178.5
+      ],
+      "indicators": {
+        "ma20": 175.1,
+        "ma50": 168.0,
+        "rsi": 66.0,
+        "macd": 3.0,
+        "bollinger_upper": 185.0,
+        "bollinger_lower": 165.0
+      },
+      "volume": 900000,
+      "market_cap": "150B"
+    },
+    {
+      "symbol": "HEALTH002",
+      "name": "医药股B",
+      "sector": "医药",
+      "current_price": 65.8,
+      "price_history": [
+        62.0,
+        63.0,
+        64.0,
+        65.0,
+        66.0,
+        67.0,
+        65.8
+      ],
+      "indicators": {
+        "ma20": 64.5,
+        "ma50": 61.0,
+        "rsi": 59.0,
+        "macd": 1.2,
+        "bollinger_upper": 69.0,
+        "bollinger_lower": 60.0
+      },
+      "volume": 2800000,
+      "market_cap": "40B"
+    },
+    {
+      "symbol": "ENERGY001",
+      "name": "能源股A",
+      "sector": "能源",
+      "current_price": 38.2,
+      "price_history": [
+        36.0,
+        37.0,
+        37.5,
+        38.0,
+        38.5,
+        39.0,
+        38.2
+      ],
+      "indicators": {
+        "ma20": 37.7,
+        "ma50": 36.5,
+        "rsi": 56.0,
+        "macd": 0.6,
+        "bollinger_upper": 40.0,
+        "bollinger_lower": 35.0
+      },
+      "volume": 4000000,
+      "market_cap": "80B"
+    }
+  ],
+  "strategies": [
+    {
+      "id": "strategy_001",
+      "name": "动量突破策略",
+      "type": "momentum",
+      "description": "基于价格突破20日移动平均线的动量策略。当价格上穿MA20时产生买入信号，下穿时产生卖出信号。",
+      "parameters": {
+        "ma_period": 20,
+        "volume_threshold": 1.5,
+        "stop_loss": 0.05,
+        "take_profit": 0.15
+      },
+      "signals": [
+        {
+          "symbol": "TECH001",
+          "signal": "buy",
+          "confidence": 0.85,
+          "reason": "价格突破MA20，成交量放大"
+        },
+        {
+          "symbol": "TECH003",
+          "signal": "buy",
+          "confidence": 0.78,
+          "reason": "价格突破MA20，MACD金叉"
+        }
+      ]
+    },
+    {
+      "id": "strategy_002",
+      "name": "均值回归策略",
+      "type": "mean_reversion",
+      "description": "基于布林带均值回归策略。当价格触及布林带下轨时买入，触及上轨时卖出。",
+      "parameters": {
+        "bollinger_period": 20,
+        "bollinger_std": 2.0,
+        "stop_loss": 0.05,
+        "take_profit": 0.10
+      },
+      "signals": [
+        {
+          "symbol": "FIN001",
+          "signal": "hold",
+          "confidence": 0.65,
+          "reason": "价格在布林带中轨附近，无明确信号"
+        },
+        {
+          "symbol": "CONS002",
+          "signal": "buy",
+          "confidence": 0.72,
+          "reason": "价格接近布林带下轨，RSI超卖"
+        }
+      ]
+    },
+    {
+      "id": "strategy_003",
+      "name": "RSI超买超卖策略",
+      "type": "oscillator",
+      "description": "基于RSI指标的超买超卖策略。RSI<30时买入，RSI>70时卖出。",
+      "parameters": {
+        "rsi_period": 14,
+        "oversold": 30,
+        "overbought": 70,
+        "stop_loss": 0.05,
+        "take_profit": 0.12
+      },
+      "signals": [
+        {
+          "symbol": "HEALTH002",
+          "signal": "buy",
+          "confidence": 0.68,
+          "reason": "RSI接近超卖区域"
+        },
+        {
+          "symbol": "TECH001",
+          "signal": "hold",
+          "confidence": 0.55,
+          "reason": "RSI处于中性区域"
+        }
+      ]
+    },
+    {
+      "id": "strategy_004",
+      "name": "MACD趋势跟踪策略",
+      "type": "trend_following",
+      "description": "基于MACD指标的趋势跟踪策略。MACD金叉买入，死叉卖出。",
+      "parameters": {
+        "macd_fast": 12,
+        "macd_slow": 26,
+        "macd_signal": 9,
+        "stop_loss": 0.05,
+        "take_profit": 0.15
+      },
+      "signals": [
+        {
+          "symbol": "TECH002",
+          "signal": "buy",
+          "confidence": 0.75,
+          "reason": "MACD金叉形成"
+        },
+        {
+          "symbol": "CONS001",
+          "signal": "hold",
+          "confidence": 0.60,
+          "reason": "MACD在零轴上方，趋势向上"
+        }
+      ]
+    },
+    {
+      "id": "strategy_005",
+      "name": "多因子选股策略",
+      "type": "multi_factor",
+      "description": "基于多个因子的综合选股策略，包括动量、价值、质量等因子。",
+      "parameters": {
+        "momentum_weight": 0.3,
+        "value_weight": 0.3,
+        "quality_weight": 0.4,
+        "rebalance_frequency": "monthly"
+      },
+      "signals": [
+        {
+          "symbol": "TECH003",
+          "signal": "buy",
+          "confidence": 0.88,
+          "reason": "动量和质量因子得分高"
+        },
+        {
+          "symbol": "HEALTH001",
+          "signal": "buy",
+          "confidence": 0.82,
+          "reason": "价值和质量因子得分高"
+        }
+      ]
+    }
+  ],
+  "risk_metrics": {
+    "portfolio_var": 0.025,
+    "max_drawdown": 0.08,
+    "sharpe_ratio": 1.5,
+    "win_rate": 0.62,
+    "profit_factor": 1.8,
+    "avg_win": 0.12,
+    "avg_loss": 0.05
+  },
+  "trading_rules": {
+    "max_position_size": 100000,
+    "max_portfolio_risk": 0.02,
+    "max_single_stock_risk": 0.05,
+    "stop_loss_default": 0.05,
+    "take_profit_default": 0.15,
+    "max_open_positions": 10
+  },
+  "market_analysis": [
+    {
+      "id": "analysis_001",
+      "title": "科技板块技术分析",
+      "content": "科技板块近期表现强势，TECH001突破关键阻力位，成交量放大。MACD指标显示多头趋势，RSI处于合理区间未超买。建议关注动量突破机会。",
+      "sector": "科技",
+      "sentiment": "bullish",
+      "key_levels": {
+        "support": 125.0,
+        "resistance": 135.0
+      }
+    },
+    {
+      "id": "analysis_002",
+      "title": "金融板块技术分析",
+      "content": "金融板块走势稳健，FIN001在布林带中轨附近震荡。MACD指标走平，短期方向不明。建议观望或采用均值回归策略。",
+      "sector": "金融",
+      "sentiment": "neutral",
+      "key_levels": {
+        "support": 43.0,
+        "resistance": 47.0
+      }
+    },
+    {
+      "id": "analysis_003",
+      "title": "消费板块技术分析",
+      "content": "消费板块CONS001创新高，但RSI接近超买区域。建议谨慎追高，可考虑分批建仓或等待回调。",
+      "sector": "消费",
+      "sentiment": "cautiously_bullish",
+      "key_levels": {
+        "support": 150.0,
+        "resistance": 162.0
+      }
+    }
+  ]
+}

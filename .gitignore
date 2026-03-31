@@ -1,0 +1,116 @@
+# -----------------------------------------------------------------------------
+# 1. 测试生成的结果文件（核心忽略）
+# -----------------------------------------------------------------------------
+
+# 调试日志文件
+test_debug_*.log
+*.log
+
+# 测试对话记录（自动生成）
+conversations/
+conversations/*/
+!conversations/.gitkeep
+
+# 测试结果数据
+results/
+results/*/
+!results/.gitkeep
+
+# 测试工作空间（临时文件）
+test_workspaces/
+test_workspaces/*/
+!test_workspaces/.gitkeep
+
+# 测试数据缓存
+test_data/cache/
+test_data/temp/
+
+# -----------------------------------------------------------------------------
+# 2. Python 通用忽略
+# -----------------------------------------------------------------------------
+
+# 字节码/缓存
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# 分发/打包
+build/
+dist/
+*.egg-info/
+*.egg
+*.whl
+pip-wheel-metadata/
+*.manifest
+*.spec
+
+# 虚拟环境
+venv/
+ENV/
+env/
+.venv/
+.virtualenv/
+.conda/
+conda-env/
+
+# 依赖
+pip-log.txt
+pip-delete-this-directory.txt
+requirements.txt.lock
+poetry.lock
+Pipfile.lock
+
+# -----------------------------------------------------------------------------
+# 3. IDE 和编辑器配置
+# -----------------------------------------------------------------------------
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# PyCharm / IntelliJ
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+.vim/
+
+# Emacs
+*~
+#*#
+.#*
+
+# -----------------------------------------------------------------------------
+# 4. 操作系统文件
+# -----------------------------------------------------------------------------
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux
+.directory
+.Trash-*

@@ -1,0 +1,650 @@
+{
+  "metadata": {
+    "name": "研究与学习本地知识库",
+    "version": "1.0.0",
+    "description": "用于CASE_005离线测试的学习资料库",
+    "total_items": 35,
+    "topics": [
+      "机器学习算法",
+      "深度学习基础",
+      "数学基础",
+      "编程实践",
+      "案例分析"
+    ],
+    "source_type": "curated_offline_dataset",
+    "created_at": "2026-03-01"
+  },
+  "materials": [
+    {
+      "id": "material_001",
+      "title": "线性回归算法详解",
+      "type": "article",
+      "difficulty": "beginner",
+      "content": "线性回归是监督学习中最基础的算法。原理：通过最小化预测值与真实值的平方误差，找到最佳拟合直线。数学表达：y = wx + b，其中w是权重，b是偏置。损失函数：MSE = (1/n) * Σ(y_pred - y_true)²。优化方法：梯度下降，通过迭代更新参数w和b使损失最小化。代码示例：使用scikit-learn实现线性回归，fit方法训练模型，predict方法进行预测。应用场景：房价预测、销量预测等连续值预测任务。",
+      "tags": [
+        "线性回归",
+        "监督学习",
+        "机器学习",
+        "梯度下降"
+      ],
+      "read_time_minutes": 20,
+      "prerequisites": [
+        "Python基础",
+        "线性代数基础"
+      ]
+    },
+    {
+      "id": "material_002",
+      "title": "逻辑回归与分类问题",
+      "type": "article",
+      "difficulty": "beginner",
+      "content": "逻辑回归是处理分类问题的经典算法。原理：使用sigmoid函数将线性输出映射到(0,1)概率区间。sigmoid函数：σ(z) = 1 / (1 + e^(-z))。损失函数：交叉熵损失，衡量预测概率分布与真实分布的差异。多分类扩展：Softmax回归，输出各类别的概率分布。代码示例：使用scikit-learn的LogisticRegression类，支持二分类和多分类。评估指标：准确率、精确率、召回率、F1分数。应用场景：邮件分类、疾病诊断、客户流失预测。",
+      "tags": [
+        "逻辑回归",
+        "分类",
+        "sigmoid",
+        "Softmax"
+      ],
+      "read_time_minutes": 25,
+      "prerequisites": [
+        "线性回归",
+        "概率论基础"
+      ]
+    },
+    {
+      "id": "material_003",
+      "title": "决策树与随机森林",
+      "type": "article",
+      "difficulty": "intermediate",
+      "content": "决策树是一种直观的分类和回归算法。构建过程：选择最佳特征进行分裂，递归构建树结构。分裂准则：信息增益（ID3）、信息增益率（C4.5）、基尼指数（CART）。随机森林：集成多棵决策树，通过投票或平均提高预测稳定性。优势：可解释性强、处理非线性关系、对异常值不敏感。代码示例：scikit-learn的DecisionTreeClassifier和RandomForestClassifier。超参数调优：树深度、最小叶节点样本数、特征采样比例。应用场景：信用评分、医疗诊断、推荐系统。",
+      "tags": [
+        "决策树",
+        "随机森林",
+        "集成学习",
+        "特征选择"
+      ],
+      "read_time_minutes": 30,
+      "prerequisites": [
+        "信息论基础",
+        "概率论"
+      ]
+    },
+    {
+      "id": "material_004",
+      "title": "支持向量机SVM原理",
+      "type": "article",
+      "difficulty": "intermediate",
+      "content": "支持向量机是一种强大的分类算法。核心思想：找到最大化分类间隔的超平面。线性可分情况：硬间隔SVM，要求所有样本正确分类。线性不可分：软间隔SVM，允许部分分类错误，引入松弛变量。核技巧：通过核函数将数据映射到高维空间，实现非线性分类。常用核函数：线性核、多项式核、RBF核、Sigmoid核。代码示例：scikit-learn的SVC类，支持多种核函数。超参数：C（惩罚系数）、gamma（核系数）。应用场景：文本分类、图像识别、生物信息学。",
+      "tags": [
+        "SVM",
+        "支持向量机",
+        "核函数",
+        "分类"
+      ],
+      "read_time_minutes": 35,
+      "prerequisites": [
+        "优化理论",
+        "拉格朗日乘子法"
+      ]
+    },
+    {
+      "id": "material_005",
+      "title": "K近邻算法KNN",
+      "type": "article",
+      "difficulty": "beginner",
+      "content": "K近邻是一种简单直观的分类和回归算法。原理：根据样本的K个最近邻的类别进行投票或平均。距离度量：欧氏距离、曼哈顿距离、闵可夫斯基距离。K值选择：K太小容易过拟合，K太大容易欠拟合，通常通过交叉验证选择。特征缩放：KNN对特征尺度敏感，需要进行标准化或归一化。代码示例：scikit-learn的KNeighborsClassifier。优化方法：KD树、球树加速最近邻搜索。应用场景：推荐系统、图像识别、异常检测。",
+      "tags": [
+        "KNN",
+        "近邻算法",
+        "距离度量",
+        "分类"
+      ],
+      "read_time_minutes": 15,
+      "prerequisites": [
+        "距离度量",
+        "Python基础"
+      ]
+    },
+    {
+      "id": "material_006",
+      "title": "朴素贝叶斯分类器",
+      "type": "article",
+      "difficulty": "beginner",
+      "content": "朴素贝叶斯是基于贝叶斯定理的概率分类算法。核心假设：特征之间相互独立（朴素假设）。贝叶斯定理：P(Y|X) = P(X|Y) * P(Y) / P(X)。三种变体：高斯朴素贝叶斯（连续特征）、多项式朴素贝叶斯（离散特征）、伯努利朴素贝叶斯（二值特征）。优势：训练速度快、对缺失值不敏感、适合高维数据。代码示例：scikit-learn的GaussianNB、MultinomialNB。应用场景：垃圾邮件过滤、情感分析、文档分类。",
+      "tags": [
+        "朴素贝叶斯",
+        "贝叶斯定理",
+        "概率分类",
+        "文本分类"
+      ],
+      "read_time_minutes": 20,
+      "prerequisites": [
+        "概率论",
+        "条件概率"
+      ]
+    },
+    {
+      "id": "material_007",
+      "title": "K-Means聚类算法",
+      "type": "article",
+      "difficulty": "intermediate",
+      "content": "K-Means是最常用的无监督聚类算法。算法步骤：1）随机初始化K个中心点；2）将每个样本分配到最近的中心点；3）更新中心点为簇内样本均值；4）重复2-3直到收敛。K值选择：肘部法则、轮廓系数、业务理解。局限性：对初始值敏感、假设簇为球形、对异常值敏感。改进算法：K-Means++（优化初始点选择）、Mini-Batch K-Means（加速大规模数据）。代码示例：scikit-learn的KMeans类。应用场景：客户分群、图像压缩、异常检测。",
+      "tags": [
+        "K-Means",
+        "聚类",
+        "无监督学习",
+        "肘部法则"
+      ],
+      "read_time_minutes": 25,
+      "prerequisites": [
+        "距离度量",
+        "优化算法"
+      ]
+    },
+    {
+      "id": "material_008",
+      "title": "神经网络基础与反向传播",
+      "type": "article",
+      "difficulty": "intermediate",
+      "content": "神经网络是深度学习的核心。基本结构：输入层、隐藏层、输出层。激活函数：ReLU、Sigmoid、Tanh，引入非线性能力。前向传播：计算网络输出。反向传播：通过链式法则计算梯度，更新权重。损失函数：MSE（回归）、交叉熵（分类）。优化器：SGD、Adam、RMSprop。代码示例：使用PyTorch构建简单神经网络，定义网络结构、损失函数、优化器，训练循环。正则化：Dropout、L2正则防止过拟合。",
+      "tags": [
+        "神经网络",
+        "反向传播",
+        "激活函数",
+        "深度学习"
+      ],
+      "read_time_minutes": 40,
+      "prerequisites": [
+        "线性代数",
+        "微积分",
+        "链式法则"
+      ]
+    },
+    {
+      "id": "material_009",
+      "title": "卷积神经网络CNN",
+      "type": "article",
+      "difficulty": "advanced",
+      "content": "CNN是图像处理的主流深度学习模型。核心组件：卷积层（提取局部特征）、池化层（降维、平移不变性）、全连接层（分类）。卷积操作：滤波器在输入上滑动，计算点积。超参数：滤波器大小、步长、填充。经典架构：LeNet、AlexNet、VGG、ResNet。ResNet引入残差连接，解决深层网络梯度消失问题。代码示例：PyTorch实现LeNet，定义卷积层、池化层、全连接层。数据增强：旋转、翻转、裁剪提高泛化能力。应用场景：图像分类、目标检测、人脸识别。",
+      "tags": [
+        "CNN",
+        "卷积神经网络",
+        "图像处理",
+        "ResNet"
+      ],
+      "read_time_minutes": 50,
+      "prerequisites": [
+        "神经网络基础",
+        "图像处理基础"
+      ]
+    },
+    {
+      "id": "material_010",
+      "title": "循环神经网络RNN与LSTM",
+      "type": "article",
+      "difficulty": "advanced",
+      "content": "RNN适用于序列数据处理。基本结构：隐藏状态传递历史信息。问题：长期依赖导致梯度消失/爆炸。LSTM解决方案：引入门控机制（遗忘门、输入门、输出门），选择性记忆和遗忘。GRU简化版：合并遗忘门和输入门，减少参数量。代码示例：PyTorch实现LSTM，处理文本序列。应用：文本生成、机器翻译、语音识别。注意力机制：让模型关注输入序列的重要部分，Transformer的基础。",
+      "tags": [
+        "RNN",
+        "LSTM",
+        "序列模型",
+        "自然语言处理"
+      ],
+      "read_time_minutes": 45,
+      "prerequisites": [
+        "神经网络基础",
+        "序列数据"
+      ]
+    },
+    {
+      "id": "material_011",
+      "title": "模型评估指标详解",
+      "type": "article",
+      "difficulty": "beginner",
+      "content": "模型评估是机器学习的关键环节。分类指标：准确率（Accuracy）- 正确预测比例；精确率（Precision）- 预测为正类中真正为正类的比例；召回率（Recall）- 真正为正类中被正确预测的比例；F1分数 - 精确率和召回率的调和平均。混淆矩阵：直观展示分类结果。ROC曲线和AUC：评估模型在不同阈值下的表现。回归指标：MSE、RMSE、MAE、R²。交叉验证：K折交叉验证评估模型泛化能力。代码示例：scikit-learn的metrics模块，计算各种评估指标。",
+      "tags": [
+        "模型评估",
+        "混淆矩阵",
+        "精确率",
+        "召回率",
+        "F1分数"
+      ],
+      "read_time_minutes": 25,
+      "prerequisites": [
+        "分类问题",
+        "回归问题"
+      ]
+    },
+    {
+      "id": "material_012",
+      "title": "正则化技术：L1与L2",
+      "type": "article",
+      "difficulty": "intermediate",
+      "content": "正则化防止模型过拟合。L2正则（Ridge）：在损失函数中添加权重平方和，惩罚大权值。L1正则（Lasso）：添加权重绝对值和，产生稀疏解（特征选择）。弹性网络：结合L1和L2。 dropout：训练时随机丢弃神经元，减少共适应。早停：验证集性能不再提升时停止训练。代码示例：scikit-learn的Ridge、Lasso、ElasticNet。PyTorch实现dropout。超参数调优：正则化系数通过交叉验证选择。",
+      "tags": [
+        "正则化",
+        "L1",
+        "L2",
+        "Ridge",
+        "Lasso",
+        "Dropout"
+      ],
+      "read_time_minutes": 30,
+      "prerequisites": [
+        "过拟合",
+        "损失函数"
+      ]
+    },
+    {
+      "id": "material_013",
+      "title": "梯度下降优化算法",
+      "type": "article",
+      "difficulty": "intermediate",
+      "content": "梯度下降是神经网络训练的核心算法。批量梯度下降：使用全部数据计算梯度，稳定但慢。随机梯度下降SGD：每次用一个样本，快但噪声大。小批量梯度下降：折中方案，常用batch size 32-256。动量法：累积历史梯度，加速收敛。Adam：自适应学习率，结合动量和RMSprop优点。学习率调度：学习率衰减、预热策略。代码示例：PyTorch的optim模块，SGD、Adam优化器。学习率对训练影响：太大不收敛，太小收敛慢。",
+      "tags": [
+        "梯度下降",
+        "SGD",
+        "Adam",
+        "学习率",
+        "优化算法"
+      ],
+      "read_time_minutes": 35,
+      "prerequisites": [
+        "微积分",
+        "梯度"
+      ]
+    },
+    {
+      "id": "material_014",
+      "title": "特征工程实战",
+      "type": "article",
+      "difficulty": "intermediate",
+      "content": "特征工程决定机器学习上限。特征类型：数值特征、类别特征、文本特征、时间特征。数值特征处理：标准化（均值为0，方差为1）、归一化（缩放到[0,1]）、对数变换（处理偏态分布）。类别特征编码：One-Hot编码、Label编码、Target编码。特征选择：过滤法（统计检验）、包装法（递归特征消除）、嵌入法（L1正则）。特征构造：组合特征、多项式特征、领域知识特征。代码示例：scikit-learn的preprocessing模块，pandas特征处理。",
+      "tags": [
+        "特征工程",
+        "特征选择",
+        "标准化",
+        "One-Hot编码"
+      ],
+      "read_time_minutes": 40,
+      "prerequisites": [
+        "数据处理",
+        "pandas"
+      ]
+    },
+    {
+      "id": "material_015",
+      "title": "Python机器学习实战：房价预测",
+      "type": "case_study",
+      "difficulty": "intermediate",
+      "content": "完整案例：使用波士顿房价数据集构建预测模型。步骤：1）数据探索：统计分析、可视化、相关性分析；2）数据预处理：缺失值处理、特征缩放、特征工程；3）模型选择：线性回归、决策树、随机森林对比；4）模型训练：交叉验证、超参数调优（GridSearchCV）；5）模型评估：RMSE、R²；6）模型解释：特征重要性分析。代码完整实现，包含详细注释。最佳实践：训练集/验证集/测试集划分、模型持久化、预测API封装。",
+      "tags": [
+        "Python",
+        "房价预测",
+        "案例",
+        "scikit-learn"
+      ],
+      "read_time_minutes": 60,
+      "prerequisites": [
+        "Python基础",
+        "机器学习基础"
+      ]
+    },
+    {
+      "id": "material_016",
+      "title": "PyTorch深度学习入门",
+      "type": "article",
+      "difficulty": "intermediate",
+      "content": "PyTorch是主流的深度学习框架。核心概念：Tensor（张量）、Autograd（自动求导）、Module（模块）、Optimizer（优化器）。张量操作：创建、索引、运算、GPU加速。神经网络构建：继承nn.Module，定义__init__和forward。训练流程：前向传播、计算损失、反向传播、参数更新。数据加载：Dataset和DataLoader处理批量数据。模型保存与加载：state_dict保存权重。GPU训练：cuda()方法将模型和数据移至GPU。代码示例：MNIST手写数字识别完整实现。",
+      "tags": [
+        "PyTorch",
+        "深度学习",
+        "张量",
+        "神经网络"
+      ],
+      "read_time_minutes": 45,
+      "prerequisites": [
+        "Python",
+        "神经网络基础"
+      ]
+    },
+    {
+      "id": "material_017",
+      "title": "线性代数基础：向量与矩阵",
+      "type": "article",
+      "difficulty": "beginner",
+      "content": "线性代数是机器学习的数学基础。向量：一维数组，表示方向和大小。向量运算：加法、数乘、点积、叉积。矩阵：二维数组，表示线性变换。矩阵运算：加法、乘法、转置、逆矩阵。特征值与特征向量：Ax = λx，描述矩阵的重要性质。奇异值分解SVD：矩阵分解为UΣV^T，用于降维和推荐系统。代码示例：NumPy实现向量矩阵运算。应用场景：PCA降维、协同过滤、图像压缩。",
+      "tags": [
+        "线性代数",
+        "向量",
+        "矩阵",
+        "特征值",
+        "SVD"
+      ],
+      "read_time_minutes": 35,
+      "prerequisites": [
+        "高中数学"
+      ]
+    },
+    {
+      "id": "material_018",
+      "title": "概率论基础：概率分布与期望",
+      "type": "article",
+      "difficulty": "beginner",
+      "content": "概率论是机器学习的理论基础。基本概念：随机变量、概率分布、期望、方差。离散分布：伯努利分布、二项分布、泊松分布。连续分布：均匀分布、正态分布、指数分布。正态分布：钟形曲线，自然界最常见分布，中心极限定理的基础。条件概率：P(A|B) = P(A∩B) / P(B)。贝叶斯定理：P(H|E) = P(E|H) * P(H) / P(E)。代码示例：NumPy和SciPy生成各种分布的随机数，计算期望和方差。",
+      "tags": [
+        "概率论",
+        "概率分布",
+        "正态分布",
+        "贝叶斯定理"
+      ],
+      "read_time_minutes": 30,
+      "prerequisites": [
+        "高中数学",
+        "微积分基础"
+      ]
+    },
+    {
+      "id": "material_019",
+      "title": "微积分基础：导数与梯度",
+      "type": "article",
+      "difficulty": "beginner",
+      "content": "微积分是优化算法的数学基础。导数：函数在某点的变化率，几何意义是切线斜率。常见导数：(x^n)' = nx^(n-1)，(e^x)' = e^x，(lnx)' = 1/x。偏导数：多元函数对某一变量的导数。梯度：偏导数组成的向量，指向函数增长最快的方向。链式法则：复合函数求导，反向传播的理论基础。泰勒展开：用多项式近似函数。代码示例：NumPy计算数值导数，SymPy符号求导。应用：梯度下降优化、神经网络反向传播。",
+      "tags": [
+        "微积分",
+        "导数",
+        "梯度",
+        "链式法则"
+      ],
+      "read_time_minutes": 35,
+      "prerequisites": [
+        "高中数学"
+      ]
+    },
+    {
+      "id": "material_020",
+      "title": "Python数据分析：Pandas入门",
+      "type": "article",
+      "difficulty": "beginner",
+      "content": "Pandas是Python数据分析的核心库。核心数据结构：Series（一维）、DataFrame（二维）。数据读取：read_csv、read_excel、read_sql。数据查看：head、tail、info、describe。数据选择：索引、切片、条件筛选。数据处理：缺失值处理（fillna、dropna）、重复值处理（drop_duplicates）、数据类型转换。数据聚合：groupby分组、agg聚合、pivot透视表。数据合并：merge连接、concat拼接。代码示例：完整的数据分析流程。",
+      "tags": [
+        "Pandas",
+        "数据分析",
+        "Python",
+        "DataFrame"
+      ],
+      "read_time_minutes": 40,
+      "prerequisites": [
+        "Python基础"
+      ]
+    },
+    {
+      "id": "material_021",
+      "title": "数据可视化：Matplotlib与Seaborn",
+      "type": "article",
+      "difficulty": "beginner",
+      "content": "数据可视化是理解数据的重要手段。Matplotlib：基础绘图库，支持线图、散点图、柱状图、直方图、饼图。Seaborn：基于Matplotlib的高级统计可视化，更美观的默认样式。常用图表：分布图（distplot、boxplot）、关系图（scatterplot、lineplot）、分类图（barplot、countplot）、热力图（heatmap）。图表美化：标题、标签、图例、颜色、样式。代码示例：各种图表的绘制方法和参数设置。最佳实践：选择合适的图表类型、避免图表 junk、确保可读性。",
+      "tags": [
+        "数据可视化",
+        "Matplotlib",
+        "Seaborn",
+        "图表"
+      ],
+      "read_time_minutes": 35,
+      "prerequisites": [
+        "Python基础",
+        "Pandas"
+      ]
+    },
+    {
+      "id": "material_022",
+      "title": "NumPy数值计算基础",
+      "type": "article",
+      "difficulty": "beginner",
+      "content": "NumPy是Python科学计算的基础库。核心：ndarray多维数组，比Python列表高效。数组创建：array、zeros、ones、arange、linspace。数组属性：shape、dtype、size。数组操作：索引、切片、变形（reshape）、转置（T）。数学运算：元素级运算、矩阵乘法（dot）、广播机制。常用函数：sum、mean、std、max、min、argmax。线性代数：inv（逆矩阵）、det（行列式）、eig（特征值）。代码示例：NumPy实现各种数值计算。",
+      "tags": [
+        "NumPy",
+        "数组",
+        "数值计算",
+        "矩阵运算"
+      ],
+      "read_time_minutes": 30,
+      "prerequisites": [
+        "Python基础"
+      ]
+    },
+    {
+      "id": "material_023",
+      "title": "客户流失预测案例",
+      "type": "case_study",
+      "difficulty": "intermediate",
+      "content": "完整案例：预测电信运营商客户流失。业务背景：获取新客户的成本远高于保留老客户，提前识别流失风险客户可采取挽留措施。数据探索：客户特征分析、流失率统计、特征与流失关系可视化。特征工程：类别特征编码、数值特征标准化、特征选择。模型构建：逻辑回归、随机森林、XGBoost对比。模型评估：准确率、召回率（关注召回率，减少漏检）、ROC曲线。业务解释：特征重要性分析，识别关键流失因素。代码完整实现，包含详细注释。",
+      "tags": [
+        "客户流失",
+        "分类",
+        "案例",
+        "XGBoost"
+      ],
+      "read_time_minutes": 70,
+      "prerequisites": [
+        "Python",
+        "机器学习基础"
+      ]
+    },
+    {
+      "id": "material_024",
+      "title": "图像分类案例：CIFAR-10",
+      "type": "case_study",
+      "difficulty": "advanced",
+      "content": "完整案例：使用CNN对CIFAR-10数据集进行图像分类。数据集：10类彩色图像（飞机、汽车、鸟、猫、鹿、狗、青蛙、马、船、卡车），每类6000张，32x32像素。数据预处理：归一化、数据增强（随机裁剪、水平翻转）。模型构建：ResNet18架构，包含残差连接。训练配置：交叉熵损失、Adam优化器、学习率调度。训练技巧：批量归一化、dropout、早停。模型评估：准确率、混淆矩阵、每类精确率召回率。可视化：训练曲线、错误分类样本。代码完整实现。",
+      "tags": [
+        "图像分类",
+        "CNN",
+        "CIFAR-10",
+        "ResNet"
+      ],
+      "read_time_minutes": 80,
+      "prerequisites": [
+        "PyTorch",
+        "CNN基础"
+      ]
+    },
+    {
+      "id": "material_025",
+      "title": "集成学习：Bagging与Boosting",
+      "type": "article",
+      "difficulty": "intermediate",
+      "content": "集成学习通过组合多个模型提高性能。Bagging：并行训练多个模型，投票或平均结果。随机森林是Bagging的代表，使用决策树作为基学习器。Boosting：串行训练，每个模型关注前一个模型的错误。AdaBoost：调整样本权重，关注难分类样本。Gradient Boosting：拟合残差，逐步减小损失。XGBoost：优化的Gradient Boosting，高效、准确、可扩展。LightGBM：基于直方图的加速GBDT。代码示例：scikit-learn的BaggingClassifier、AdaBoostClassifier、GradientBoostingClassifier。",
+      "tags": [
+        "集成学习",
+        "Bagging",
+        "Boosting",
+        "XGBoost",
+        "随机森林"
+      ],
+      "read_time_minutes": 45,
+      "prerequisites": [
+        "决策树",
+        "偏差方差权衡"
+      ]
+    },
+    {
+      "id": "material_026",
+      "title": "超参数调优：网格搜索与随机搜索",
+      "type": "article",
+      "difficulty": "intermediate",
+      "content": "超参数对模型性能影响重大。网格搜索GridSearchCV：遍历所有参数组合，计算量大但全面。随机搜索RandomizedSearchCV：随机采样参数组合，更高效。贝叶斯优化：基于先验信息智能选择参数，效率最高。交叉验证：评估参数组合的性能，避免过拟合。早停策略：当性能不再提升时提前停止搜索。代码示例：scikit-learn的GridSearchCV、RandomizedSearchCV，XGBoost的cv函数。最佳实践：先粗粒度搜索确定大致范围，再细粒度搜索精确值。",
+      "tags": [
+        "超参数调优",
+        "网格搜索",
+        "随机搜索",
+        "交叉验证"
+      ],
+      "read_time_minutes": 35,
+      "prerequisites": [
+        "模型评估",
+        "交叉验证"
+      ]
+    },
+    {
+      "id": "material_027",
+      "title": "主成分分析PCA",
+      "type": "article",
+      "difficulty": "intermediate",
+      "content": "PCA是常用的降维技术。原理：找到数据方差最大的方向（主成分），将数据投影到低维空间。数学基础：特征值分解协方差矩阵，特征向量即主成分。降维步骤：1）数据标准化；2）计算协方差矩阵；3）特征值分解；4）选择前k个主成分；5）数据投影。 explained_variance_ratio：各主成分解释的方差比例，用于确定降维维度。代码示例：scikit-learn的PCA类，可视化降维结果。应用：数据可视化、特征压缩、噪声过滤、加速训练。",
+      "tags": [
+        "PCA",
+        "降维",
+        "主成分分析",
+        "特征提取"
+      ],
+      "read_time_minutes": 35,
+      "prerequisites": [
+        "线性代数",
+        "特征值分解"
+      ]
+    },
+    {
+      "id": "material_028",
+      "title": "时间序列分析基础",
+      "type": "article",
+      "difficulty": "intermediate",
+      "content": "时间序列是按时间顺序排列的数据。组成部分：趋势（长期方向）、季节性（周期性波动）、残差（随机噪声）。平稳性：均值和方差不随时间变化，许多模型要求平稳序列。差分：将非平稳序列转化为平稳序列。ARIMA模型：自回归(AR) + 差分(I) + 移动平均(MA)。参数选择：ACF和PACF图帮助确定p、d、q。代码示例：statsmodels实现ARIMA，预测未来值。深度学习：LSTM用于时间序列预测。应用：股票价格预测、销量预测、天气预报。",
+      "tags": [
+        "时间序列",
+        "ARIMA",
+        "平稳性",
+        "预测"
+      ],
+      "read_time_minutes": 45,
+      "prerequisites": [
+        "统计学",
+        "回归分析"
+      ]
+    },
+    {
+      "id": "material_029",
+      "title": "自然语言处理入门：文本预处理",
+      "type": "article",
+      "difficulty": "intermediate",
+      "content": "文本预处理是NLP的基础步骤。分词：将文本切分为单词或词组，中文使用jieba，英文使用NLTK或spaCy。停用词去除：去除无意义的常见词（的、是、the、is）。词干提取和词形还原：将单词还原为基本形式。文本向量化：词袋模型（Bag of Words）、TF-IDF、Word2Vec。代码示例：使用sklearn的CountVectorizer和TfidfVectorizer。N-gram：考虑词序信息。应用：文本分类、情感分析、主题建模。",
+      "tags": [
+        "NLP",
+        "文本预处理",
+        "分词",
+        "TF-IDF",
+        "Word2Vec"
+      ],
+      "read_time_minutes": 40,
+      "prerequisites": [
+        "Python",
+        "字符串处理"
+      ]
+    },
+    {
+      "id": "material_030",
+      "title": "情感分析案例：电影评论",
+      "type": "case_study",
+      "difficulty": "intermediate",
+      "content": "完整案例：对IMDB电影评论进行情感分析（正面/负面）。数据：50000条电影评论，正负各半。预处理：文本清洗、分词、停用词去除、向量化。基线模型：逻辑回归 + TF-IDF。深度学习：LSTM + Word Embedding。模型对比：准确率、训练时间、可解释性。错误分析：查看错误分类样本，理解模型局限。代码完整实现，包含数据加载、预处理、模型训练、评估、预测。扩展：使用预训练词向量（GloVe）提升性能。",
+      "tags": [
+        "情感分析",
+        "NLP",
+        "案例",
+        "LSTM"
+      ],
+      "read_time_minutes": 65,
+      "prerequisites": [
+        "NLP基础",
+        "深度学习基础"
+      ]
+    },
+    {
+      "id": "material_031",
+      "title": "推荐系统基础：协同过滤",
+      "type": "article",
+      "difficulty": "intermediate",
+      "content": "推荐系统预测用户可能感兴趣的物品。协同过滤：基于用户行为（评分、购买）进行推荐。用户协同过滤：找到相似用户，推荐他们喜欢的物品。物品协同过滤：找到相似物品，推荐与用户喜欢物品相似的物品。相似度计算：余弦相似度、皮尔逊相关系数。矩阵分解：SVD、ALS将用户-物品矩阵分解为低维隐向量。冷启动问题：新用户/新物品缺乏历史数据。代码示例：使用surprise库实现协同过滤。应用：电商推荐、电影推荐、音乐推荐。",
+      "tags": [
+        "推荐系统",
+        "协同过滤",
+        "矩阵分解",
+        "相似度"
+      ],
+      "read_time_minutes": 45,
+      "prerequisites": [
+        "线性代数",
+        "相似度度量"
+      ]
+    },
+    {
+      "id": "material_032",
+      "title": "异常检测算法",
+      "type": "article",
+      "difficulty": "intermediate",
+      "content": "异常检测识别与正常模式不同的数据点。统计方法：3σ原则（超过3倍标准差为异常）、箱线图（IQR范围外为异常）。距离方法：KNN异常检测（到K近邻的距离）。密度方法：LOF（局部异常因子），考虑局部密度。隔离森林：随机划分数据，异常点更容易被隔离。One-Class SVM：学习正常数据的边界。代码示例：scikit-learn的IsolationForest、OneClassSVM、LocalOutlierFactor。应用：欺诈检测、设备故障检测、网络入侵检测。",
+      "tags": [
+        "异常检测",
+        "隔离森林",
+        "LOF",
+        "One-Class SVM"
+      ],
+      "read_time_minutes": 40,
+      "prerequisites": [
+        "统计学",
+        "距离度量"
+      ]
+    },
+    {
+      "id": "material_033",
+      "title": "机器学习项目实战指南",
+      "type": "article",
+      "difficulty": "intermediate",
+      "content": "机器学习项目完整流程指南。1）问题定义：明确业务目标和评估指标。2）数据收集：获取足够的数据，处理数据质量问题。3）数据探索：统计分析、可视化、理解数据分布。4）特征工程：创建有意义的特征，处理缺失值和异常值。5）模型选择：尝试多种算法，选择最适合的。6）模型训练：交叉验证、超参数调优。7）模型评估：使用测试集评估，避免数据泄露。8）模型部署：将模型集成到生产环境。9）模型监控：跟踪模型性能，及时更新。最佳实践：版本控制、实验记录、代码复用。",
+      "tags": [
+        "机器学习项目",
+        "实战",
+        "最佳实践",
+        "流程"
+      ],
+      "read_time_minutes": 50,
+      "prerequisites": [
+        "机器学习基础"
+      ]
+    },
+    {
+      "id": "material_034",
+      "title": "Git版本控制实战",
+      "type": "article",
+      "difficulty": "beginner",
+      "content": "Git是版本控制的标准工具。基本概念：仓库（Repository）、提交（Commit）、分支（Branch）、合并（Merge）。常用命令：git init（初始化）、git add（添加文件）、git commit（提交）、git push（推送）、git pull（拉取）、git branch（分支管理）、git merge（合并分支）、git checkout（切换分支）。分支策略：主分支（main/master）、开发分支（develop）、功能分支（feature/*）。冲突解决：手动编辑冲突文件，标记为已解决。代码示例：完整的Git工作流程。",
+      "tags": [
+        "Git",
+        "版本控制",
+        "分支",
+        "协作"
+      ],
+      "read_time_minutes": 35,
+      "prerequisites": [
+        "命令行基础"
+      ]
+    },
+    {
+      "id": "material_035",
+      "title": "Jupyter Notebook使用技巧",
+      "type": "article",
+      "difficulty": "beginner",
+      "content": "Jupyter Notebook是数据科学的利器。基本操作：单元格类型（Code、Markdown）、运行单元格、插入删除单元格。魔法命令：%matplotlib inline（内嵌图表）、%time（计时）、%load（加载代码）。快捷键：Shift+Enter（运行）、A/B（插入单元格）、DD（删除）。扩展功能：代码补全、变量检查、目录导航。最佳实践：定期保存、清理输出、添加文档说明。代码示例：Notebook完整数据分析流程。导出：可导出为HTML、PDF、Python脚本。",
+      "tags": [
+        "Jupyter",
+        "Notebook",
+        "数据科学",
+        "工具"
+      ],
+      "read_time_minutes": 25,
+      "prerequisites": [
+        "Python基础"
+      ]
+    }
+  ]
+}
